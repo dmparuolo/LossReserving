@@ -1,0 +1,12 @@
+[project]
+name = "loss-reserving"
+version = "0.1.0"
+description = "Insurance loss reserving app"
+readme = "README.md"
+requires-python = ">=3.12"
+# Dependencies live in requirements.txt and requirements-dev.txt.
+dynamic = ["dependencies"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -1,0 +1,5 @@
+# Needed to develop and test the app.
+-r requirements.txt
+pytest>=9.2,<10
+# Only checks our Mack results. The app never takes a number from it.
+chainladder>=0.10.1,<0.11

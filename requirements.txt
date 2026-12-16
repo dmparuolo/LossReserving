@@ -1,0 +1,5 @@
+# Needed to run the app.
+# For development, install requirements-dev.txt, which includes this file.
+streamlit>=1.68,<2
+pandas>=3.1,<4
+plotly>=7.2,<8

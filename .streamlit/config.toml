@@ -1,0 +1,8 @@
+[server]
+# Only this computer can reach the app.
+address = "localhost"
+# Skip the email question Streamlit asks on its first run.
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false
